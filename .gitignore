@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# Environment variables / secrets
+.env
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
